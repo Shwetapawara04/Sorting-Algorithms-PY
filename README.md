@@ -7,9 +7,6 @@ A collection of sorting algorithms implemented using Python with simple and easy
 1. Merge Sort
 2. Quick Sort
 3. Heap Sort
-4. Bubble Sort
-5. Selection Sort
-6. Insertion Sort
 
 🛠️ Technologies Used
 
